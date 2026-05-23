@@ -1,0 +1,38 @@
+# BayesNet  [SimulatedAnnealing]
+# Command : java -Xmx2g -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.bayes.BayesNet -D -Q weka.classifiers.bayes.net.search.local.SimulatedAnnealing -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 67.7s
+
+java.lang.reflect.InaccessibleObjectException: Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @31b7dea0
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Method.java:182)
+	at java.base/java.lang.reflect.Method.setAccessible(Method.java:176)
+	at weka.core.WekaPackageClassLoaderManager.injectClasses(WekaPackageClassLoaderManager.java:792)
+	at weka.core.WekaPackageClassLoaderManager.injectAllClassesInFromStream(WekaPackageClassLoaderManager.java:690)
+	at weka.core.WekaPackageClassLoaderManager.injectMTJCoreClasses(WekaPackageClassLoaderManager.java:118)
+	at weka.core.WekaPackageManager.<clinit>(WekaPackageManager.java:255)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:241)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:184)
+	at weka.core.Utils.readProperties(Utils.java:183)
+	at weka.core.Capabilities.<clinit>(Capabilities.java:104)
+	at weka.classifiers.AbstractClassifier.getCapabilities(AbstractClassifier.java:509)
+	at weka.classifiers.bayes.BayesNet.getCapabilities(BayesNet.java:172)
+	at weka.classifiers.bayes.BayesNet.buildClassifier(BayesNet.java:200)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.bayes.BayesNet.main(BayesNet.java:940)
+java.lang.NegativeArraySizeException: -294215296
+	at weka.classifiers.bayes.net.search.local.LocalScoreSearchAlgorithm.calcNodeScorePlain(LocalScoreSearchAlgorithm.java:245)
+	at weka.classifiers.bayes.net.search.local.LocalScoreSearchAlgorithm.calcNodeScore(LocalScoreSearchAlgorithm.java:182)
+	at weka.classifiers.bayes.net.search.local.LocalScoreSearchAlgorithm.calcScoreWithExtraParent(LocalScoreSearchAlgorithm.java:498)
+	at weka.classifiers.bayes.net.search.local.SimulatedAnnealing.search(SimulatedAnnealing.java:210)
+	at weka.classifiers.bayes.net.search.SearchAlgorithm.buildStructure(SearchAlgorithm.java:327)
+	at weka.classifiers.bayes.net.search.local.LocalScoreSearchAlgorithm.buildStructure(LocalScoreSearchAlgorithm.java:169)
+	at weka.classifiers.bayes.BayesNet.buildStructure(BayesNet.java:339)
+	at weka.classifiers.bayes.BayesNet.buildClassifier(BayesNet.java:227)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.bayes.BayesNet.main(BayesNet.java:940)

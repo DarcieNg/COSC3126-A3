@@ -1,0 +1,104 @@
+# OneR  [B8]
+# Command : java -Xmx2g -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.rules.OneR -B 8 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 0.5s
+
+
+Options: -B 8 
+
+=== Classifier model (full training set) ===
+
+capital-gain:
+	< 3048.0	-> <=50K
+	< 3120.0	-> >50K
+	< 4243.5	-> <=50K
+	< 4401.0	-> >50K
+	< 4668.5	-> <=50K
+	< 4826.0	-> >50K
+	< 5119.0	-> <=50K
+	< 5316.5	-> >50K
+	< 5505.5	-> <=50K
+	< 6457.5	-> >50K
+	< 7073.5	-> <=50K
+	>= 7073.5	-> >50K
+(26340/32561 instances correct)
+
+
+Time taken to build model: 0.11 seconds
+
+Time taken to test model on training data: 0.06 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       26340               80.8943 %
+Incorrectly Classified Instances      6221               19.1057 %
+Kappa statistic                          0.2872
+Mean absolute error                      0.1911
+Root mean squared error                  0.4371
+Relative absolute error                 52.2514 %
+Root relative squared error            102.2278 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.998    0.788    0.800      0.998    0.888      0.404    0.605     0.800     <=50K
+                 0.212    0.002    0.974      0.212    0.349      0.404    0.605     0.396     >50K
+Weighted Avg.    0.809    0.598    0.842      0.809    0.758      0.404    0.605     0.703     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 24675    45 |     a = <=50K
+  6176  1665 |     b = >50K
+
+Time taken to test model on test data: 0.02 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13221               81.2051 %
+Incorrectly Classified Instances      3060               18.7949 %
+Kappa statistic                          0.2852
+Mean absolute error                      0.1879
+Root mean squared error                  0.4335
+Relative absolute error                 51.7377 %
+Root relative squared error            102.0583 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.998    0.791    0.803      0.998    0.890      0.403    0.604     0.803     <=50K
+                 0.209    0.002    0.977      0.209    0.345      0.403    0.604     0.391     >50K
+Weighted Avg.    0.812    0.604    0.844      0.812    0.761      0.403    0.604     0.706     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 12416    19 |     a = <=50K
+  3041   805 |     b = >50K
+
+java.lang.reflect.InaccessibleObjectException: Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @67f89fa3
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Method.java:182)
+	at java.base/java.lang.reflect.Method.setAccessible(Method.java:176)
+	at weka.core.WekaPackageClassLoaderManager.injectClasses(WekaPackageClassLoaderManager.java:792)
+	at weka.core.WekaPackageClassLoaderManager.injectAllClassesInFromStream(WekaPackageClassLoaderManager.java:690)
+	at weka.core.WekaPackageClassLoaderManager.injectMTJCoreClasses(WekaPackageClassLoaderManager.java:118)
+	at weka.core.WekaPackageManager.<clinit>(WekaPackageManager.java:255)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:241)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:184)
+	at weka.core.Utils.readProperties(Utils.java:183)
+	at weka.core.Capabilities.<clinit>(Capabilities.java:104)
+	at weka.classifiers.AbstractClassifier.getCapabilities(AbstractClassifier.java:509)
+	at weka.classifiers.rules.OneR.getCapabilities(OneR.java:289)
+	at weka.classifiers.rules.OneR.buildClassifier(OneR.java:317)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.rules.OneR.main(OneR.java:800)

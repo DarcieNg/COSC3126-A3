@@ -1,0 +1,71 @@
+# clf_bagging_REPTree_100bags
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.meta.Bagging -W weka.classifiers.trees.REPTree -I 100 -num-slots 0 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 4.7s
+
+
+Options: -W weka.classifiers.trees.REPTree -I 100 -num-slots 0 
+
+=== Classifier model (full training set) ===
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.REPTree -M 2 -V 0.001 -N 3 -S 1 -L -1 -I 0.0
+
+Time taken to build model: 3.15 seconds
+
+Time taken to test model on training data: 0.83 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       29553               90.762  %
+Incorrectly Classified Instances      3008                9.238  %
+Kappa statistic                          0.7331
+Mean absolute error                      0.1607
+Root mean squared error                  0.261 
+Relative absolute error                 43.9503 %
+Root relative squared error             61.0384 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.964    0.270    0.918      0.964    0.941      0.737    0.961     0.987     <=50K
+                 0.730    0.036    0.865      0.730    0.792      0.737    0.961     0.902     >50K
+Weighted Avg.    0.908    0.213    0.906      0.908    0.905      0.737    0.961     0.967     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23827   893 |     a = <=50K
+  2115  5726 |     b = >50K
+
+Time taken to test model on test data: 0.36 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13898               85.3633 %
+Incorrectly Classified Instances      2383               14.6367 %
+Kappa statistic                          0.5686
+Mean absolute error                      0.1966
+Root mean squared error                  0.3191
+Relative absolute error                 54.1085 %
+Root relative squared error             75.116  %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.931    0.396    0.884      0.931    0.907      0.573    0.904     0.967     <=50K
+                 0.604    0.069    0.730      0.604    0.661      0.573    0.904     0.770     >50K
+Weighted Avg.    0.854    0.319    0.847      0.854    0.849      0.573    0.904     0.920     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11576   859 |     a = <=50K
+  1524  2322 |     b = >50K
+

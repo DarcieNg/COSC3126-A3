@@ -1,0 +1,78 @@
+# K-Means k=8
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.clusterers.SimpleKMeans -N 8 -I 500 -S 10 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_nomissing.arff -c last
+# Elapsed : 0.7s
+
+
+
+=== Clustering stats for training data ===
+
+
+kMeans
+======
+
+Number of iterations: 16
+Within cluster sum of squared errors: 70491.79827215345
+
+Initial starting points (random):
+
+Cluster 0: 52,Local-gov,155141,Doctorate,16,Married-civ-spouse,Prof-specialty,Wife,White,Female,0,0,40,United-States
+Cluster 1: 17,Private,142964,11th,7,Never-married,Other-service,Own-child,White,Male,0,0,20,United-States
+Cluster 2: 44,Private,261497,HS-grad,9,Married-civ-spouse,Handlers-cleaners,Husband,Black,Male,0,0,40,United-States
+Cluster 3: 30,Private,162623,Bachelors,13,Never-married,Prof-specialty,Not-in-family,White,Female,0,0,40,United-States
+Cluster 4: 25,Private,252752,HS-grad,9,Never-married,Other-service,Unmarried,White,Female,0,0,40,United-States
+Cluster 5: 18,Private,51789,Some-college,10,Never-married,Other-service,Own-child,White,Male,0,0,8,United-States
+Cluster 6: 59,Private,107833,10th,6,Married-civ-spouse,Transport-moving,Husband,White,Male,0,1485,40,United-States
+Cluster 7: 48,Private,144397,Some-college,10,Divorced,Prof-specialty,Unmarried,Black,Female,0,0,30,United-States
+
+
+Final cluster centroids:
+                                                           Cluster#
+Attribute                              Full Data                  0                  1                  2                  3                  4                  5                  6                  7
+                                       (32561.0)           (1120.0)           (3430.0)           (9078.0)           (3716.0)           (3341.0)           (3113.0)           (5636.0)           (3127.0)
+========================================================================================================================================================================================================
+age                                      38.5816            43.5839             24.463            43.8652            34.2298            39.7079            25.6852            44.2072            43.6057
+workclass                                Private          Local-gov            Private            Private            Private            Private            Private            Private            Private
+fnlwgt                               189778.3665         178126.308        205447.6694        188491.9612        188103.6222        187388.9494        194615.2509         185892.989        187229.5155
+education                                HS-grad            Masters            HS-grad            HS-grad          Bachelors            HS-grad       Some-college          Bachelors       Some-college
+education-num                            10.0807             11.733             7.9341             8.6222            12.3813             8.4008            10.3884            12.8948             9.7602
+marital-status                Married-civ-spouse Married-civ-spouse      Never-married Married-civ-spouse      Never-married      Never-married      Never-married Married-civ-spouse           Divorced
+occupation                        Prof-specialty     Prof-specialty      Other-service       Craft-repair     Prof-specialty      Other-service      Other-service    Exec-managerial       Adm-clerical
+relationship                             Husband               Wife          Own-child            Husband      Not-in-family      Not-in-family          Own-child            Husband          Unmarried
+race                                       White              White              White              White              White              White              White              White              White
+sex                                         Male             Female               Male               Male             Female             Female               Male               Male             Female
+capital-gain                           1077.6488          1733.4473           116.0679           736.1772           949.8746           328.2601           236.8831          3429.7388           439.0333
+capital-loss                             87.3038           144.5161            39.3825            91.1566            69.4914            53.7552            48.6097           173.0449             49.188
+hours-per-week                           40.4375            37.9562            35.5458            43.2503            40.1526            36.7722            34.5936            45.7072            39.1001
+native-country                     United-States      United-States      United-States      United-States      United-States      United-States      United-States      United-States      United-States
+
+
+Clustered Instances
+
+0       1120 (  3%)
+1       3430 ( 11%)
+2       9078 ( 28%)
+3       3716 ( 11%)
+4       3341 ( 10%)
+5       3113 ( 10%)
+6       5636 ( 17%)
+7       3127 ( 10%)
+
+
+Class attribute: income
+Classes to Clusters:
+
+    0    1    2    3    4    5    6    7  <-- assigned to cluster
+  593 3397 6507 3166 3188 3038 1976 2855 | <=50K
+  527   33 2571  550  153   75 3660  272 | >50K
+
+Cluster 0 <-- No class
+Cluster 1 <-- No class
+Cluster 2 <-- <=50K
+Cluster 3 <-- No class
+Cluster 4 <-- No class
+Cluster 5 <-- No class
+Cluster 6 <-- >50K
+Cluster 7 <-- No class
+
+Incorrectly clustered instances :	22394.0	 68.7755 %
+

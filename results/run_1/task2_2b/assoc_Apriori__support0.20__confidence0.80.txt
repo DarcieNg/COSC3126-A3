@@ -1,0 +1,47 @@
+# Apriori  support>=0.20  confidence>=0.80
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.associations.Apriori -N 20 -M 0.20 -C 0.80 -D 0.01 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_assoc.arff
+# Elapsed : 0.6s
+
+
+Apriori
+=======
+
+Minimum support: 0.8 (26049 instances)
+Minimum metric <confidence>: 0.8
+Number of cycles performed: 20
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 4
+
+Size of set of large itemsets L(2): 5
+
+Size of set of large itemsets L(3): 2
+
+Best rules found:
+
+ 1. native-country=United-States 29170 ==> capital-gain='(-inf-19999.8]' 28944    <conf:(0.99)> lift:(1) lev:(0) [0] conv:(1)
+ 2. race=White 27816 ==> capital-gain='(-inf-19999.8]' 27590    <conf:(0.99)> lift:(1) lev:(-0) [-9] conv:(0.95)
+ 3. capital-loss='(-inf-871.2]' native-country=United-States 27816 ==> capital-gain='(-inf-19999.8]' 27590    <conf:(0.99)> lift:(1) lev:(-0) [-9] conv:(0.95)
+ 4. capital-loss='(-inf-871.2]' 31070 ==> capital-gain='(-inf-19999.8]' 30817    <conf:(0.99)> lift:(1) lev:(-0) [-11] conv:(0.95)
+ 5. race=White capital-loss='(-inf-871.2]' 26492 ==> capital-gain='(-inf-19999.8]' 26266    <conf:(0.99)> lift:(1) lev:(-0) [-20] conv:(0.91)
+ 6. capital-gain='(-inf-19999.8]' 32308 ==> capital-loss='(-inf-871.2]' 30817    <conf:(0.95)> lift:(1) lev:(-0) [-11] conv:(0.99)
+ 7. native-country=United-States 29170 ==> capital-loss='(-inf-871.2]' 27816    <conf:(0.95)> lift:(1) lev:(-0) [-18] conv:(0.99)
+ 8. capital-gain='(-inf-19999.8]' native-country=United-States 28944 ==> capital-loss='(-inf-871.2]' 27590    <conf:(0.95)> lift:(1) lev:(-0) [-28] conv:(0.98)
+ 9. race=White 27816 ==> capital-loss='(-inf-871.2]' 26492    <conf:(0.95)> lift:(1) lev:(-0) [-50] conv:(0.96)
+10. race=White capital-gain='(-inf-19999.8]' 27590 ==> capital-loss='(-inf-871.2]' 26266    <conf:(0.95)> lift:(1) lev:(-0) [-60] conv:(0.95)
+11. native-country=United-States 29170 ==> capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 27590    <conf:(0.95)> lift:(1) lev:(-0) [-17] conv:(0.99)
+12. race=White 27816 ==> capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 26266    <conf:(0.94)> lift:(1) lev:(-0) [-60] conv:(0.96)
+13. capital-gain='(-inf-19999.8]' 32308 ==> native-country=United-States 28944    <conf:(0.9)> lift:(1) lev:(0) [0] conv:(1)
+14. capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 30817 ==> native-country=United-States 27590    <conf:(0.9)> lift:(1) lev:(-0) [-17] conv:(0.99)
+15. capital-loss='(-inf-871.2]' 31070 ==> native-country=United-States 27816    <conf:(0.9)> lift:(1) lev:(-0) [-18] conv:(0.99)
+16. capital-loss='(-inf-871.2]' 31070 ==> capital-gain='(-inf-19999.8]' native-country=United-States 27590    <conf:(0.89)> lift:(1) lev:(-0) [-28] conv:(0.99)
+17. capital-gain='(-inf-19999.8]' 32308 ==> race=White 27590    <conf:(0.85)> lift:(1) lev:(-0) [-9] conv:(1)
+18. capital-gain='(-inf-19999.8]' 32308 ==> capital-loss='(-inf-871.2]' native-country=United-States 27590    <conf:(0.85)> lift:(1) lev:(-0) [-9] conv:(1)
+19. capital-loss='(-inf-871.2]' 31070 ==> race=White 26492    <conf:(0.85)> lift:(1) lev:(-0) [-50] conv:(0.99)
+20. capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 30817 ==> race=White 26266    <conf:(0.85)> lift:(1) lev:(-0) [-60] conv:(0.99)
+
+=== Evaluation ===
+
+Elapsed time: 0.459s
+

@@ -1,0 +1,95 @@
+# RandomForest  [I200]
+# Command : java -Xmx2g -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.trees.RandomForest -I 200 -num-slots 0 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 11.0s
+
+
+Options: -I 200 -num-slots 0 
+
+=== Classifier model (full training set) ===
+
+RandomForest
+
+Bagging with 200 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -do-not-check-capabilities
+
+Time taken to build model: 2.68 seconds
+
+Time taken to test model on training data: 5.37 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       32523               99.8833 %
+Incorrectly Classified Instances        38                0.1167 %
+Kappa statistic                          0.9968
+Mean absolute error                      0.0748
+Root mean squared error                  0.1258
+Relative absolute error                 20.4682 %
+Root relative squared error             29.4182 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    0.004    0.999      1.000    0.999      0.997    1.000     1.000     <=50K
+                 0.996    0.000    1.000      0.996    0.998      0.997    1.000     1.000     >50K
+Weighted Avg.    0.999    0.003    0.999      0.999    0.999      0.997    1.000     1.000     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 24717     3 |     a = <=50K
+    35  7806 |     b = >50K
+
+Time taken to test model on test data: 2.57 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13812               84.8351 %
+Incorrectly Classified Instances      2469               15.1649 %
+Kappa statistic                          0.5511
+Mean absolute error                      0.1955
+Root mean squared error                  0.3243
+Relative absolute error                 53.8107 %
+Root relative squared error             76.3445 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.929    0.413    0.879      0.929    0.903      0.556    0.897     0.964     <=50K
+                 0.587    0.071    0.720      0.587    0.646      0.556    0.897     0.753     >50K
+Weighted Avg.    0.848    0.332    0.841      0.848    0.843      0.556    0.897     0.914     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11556   879 |     a = <=50K
+  1590  2256 |     b = >50K
+
+java.lang.reflect.InaccessibleObjectException: Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @606d8acf
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Method.java:182)
+	at java.base/java.lang.reflect.Method.setAccessible(Method.java:176)
+	at weka.core.WekaPackageClassLoaderManager.injectClasses(WekaPackageClassLoaderManager.java:792)
+	at weka.core.WekaPackageClassLoaderManager.injectAllClassesInFromStream(WekaPackageClassLoaderManager.java:690)
+	at weka.core.WekaPackageClassLoaderManager.injectMTJCoreClasses(WekaPackageClassLoaderManager.java:118)
+	at weka.core.WekaPackageManager.<clinit>(WekaPackageManager.java:255)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:241)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:184)
+	at weka.core.Utils.readProperties(Utils.java:183)
+	at weka.core.Capabilities.<clinit>(Capabilities.java:104)
+	at weka.classifiers.AbstractClassifier.getCapabilities(AbstractClassifier.java:509)
+	at weka.classifiers.trees.RandomTree.getCapabilities(RandomTree.java:690)
+	at weka.classifiers.trees.RandomForest.getCapabilities(RandomForest.java:228)
+	at weka.classifiers.meta.Bagging.buildClassifier(Bagging.java:681)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.trees.RandomForest.main(RandomForest.java:871)

@@ -1,0 +1,69 @@
+# K-Means k=5
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.clusterers.SimpleKMeans -N 5 -I 500 -S 10 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_nomissing.arff -c last
+# Elapsed : 0.6s
+
+
+
+=== Clustering stats for training data ===
+
+
+kMeans
+======
+
+Number of iterations: 6
+Within cluster sum of squared errors: 79954.67298575962
+
+Initial starting points (random):
+
+Cluster 0: 52,Local-gov,155141,Doctorate,16,Married-civ-spouse,Prof-specialty,Wife,White,Female,0,0,40,United-States
+Cluster 1: 17,Private,142964,11th,7,Never-married,Other-service,Own-child,White,Male,0,0,20,United-States
+Cluster 2: 44,Private,261497,HS-grad,9,Married-civ-spouse,Handlers-cleaners,Husband,Black,Male,0,0,40,United-States
+Cluster 3: 30,Private,162623,Bachelors,13,Never-married,Prof-specialty,Not-in-family,White,Female,0,0,40,United-States
+Cluster 4: 25,Private,252752,HS-grad,9,Never-married,Other-service,Unmarried,White,Female,0,0,40,United-States
+
+
+Final cluster centroids:
+                                                           Cluster#
+Attribute                              Full Data                  0                  1                  2                  3                  4
+                                       (32561.0)           (1739.0)           (6072.0)          (14561.0)           (5197.0)           (4992.0)
+===============================================================================================================================================
+age                                      38.5816            43.9816            25.9669             43.705            37.2829            38.4525
+workclass                                Private          Local-gov            Private            Private            Private            Private
+fnlwgt                               189778.3665        179876.8436         198539.999        188168.0852        186964.2906        190197.0715
+education                                HS-grad            Masters       Some-college            HS-grad          Bachelors            HS-grad
+education-num                            10.0807            11.8735             9.1042            10.0771             11.868             8.7937
+marital-status                Married-civ-spouse Married-civ-spouse      Never-married Married-civ-spouse      Never-married      Never-married
+occupation                        Prof-specialty     Prof-specialty      Other-service       Craft-repair     Prof-specialty      Other-service
+relationship                             Husband               Wife          Own-child            Husband      Not-in-family          Unmarried
+race                                       White              White              White              White              White              White
+sex                                         Male             Female               Male               Male             Female             Female
+capital-gain                           1077.6488          1910.1024           187.4399          1654.0057           987.3641           283.2959
+capital-loss                             87.3038           151.3318            43.7828           117.9795            74.3856            41.9079
+hours-per-week                           40.4375            39.2352            35.2839            44.0271            39.8653            37.2498
+native-country                     United-States      United-States      United-States      United-States      United-States      United-States
+
+
+Clustered Instances
+
+0       1739 (  5%)
+1       6072 ( 19%)
+2      14561 ( 45%)
+3       5197 ( 16%)
+4       4992 ( 15%)
+
+
+Class attribute: income
+Classes to Clusters:
+
+    0    1    2    3    4  <-- assigned to cluster
+  894 5931 8683 4410 4802 | <=50K
+  845  141 5878  787  190 | >50K
+
+Cluster 0 <-- No class
+Cluster 1 <-- <=50K
+Cluster 2 <-- >50K
+Cluster 3 <-- No class
+Cluster 4 <-- No class
+
+Incorrectly clustered instances :	20752.0	 63.7327 %
+

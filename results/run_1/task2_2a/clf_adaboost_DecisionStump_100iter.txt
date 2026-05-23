@@ -1,0 +1,2372 @@
+# clf_adaboost_DecisionStump_100iter
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.meta.AdaBoostM1 -W weka.classifiers.trees.DecisionStump -I 100 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 2.8s
+
+
+Options: -W weka.classifiers.trees.DecisionStump -I 100 
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-civ-spouse : <=50K
+marital-status != Married-civ-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-civ-spouse
+<=50K	>50K	
+0.5531517094017094	0.4468482905982906	
+marital-status != Married-civ-spouse
+<=50K	>50K	
+0.934660221779926	0.06533977822007393	
+marital-status is missing
+<=50K	>50K	
+0.7591904425539756	0.2408095574460244	
+
+
+Weight: 1.15
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-civ-spouse : >50K
+marital-status != Married-civ-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-civ-spouse
+<=50K	>50K	
+0.28194521387011195	0.718054786129888	
+marital-status != Married-civ-spouse
+<=50K	>50K	
+0.8194071138615403	0.18059288613845967	
+marital-status is missing
+<=50K	>50K	
+0.5000000000000437	0.49999999999995615	
+
+
+Weight: 1.15
+
+Decision Stump
+
+Classifications
+
+education-num <= 12.5 : <=50K
+education-num > 12.5 : >50K
+education-num is missing : <=50K
+
+Class distributions
+
+education-num <= 12.5
+<=50K	>50K	
+0.6975267869413037	0.30247321305869646	
+education-num > 12.5
+<=50K	>50K	
+0.2870087596030914	0.7129912403969086	
+education-num is missing
+<=50K	>50K	
+0.5668304946592718	0.43316950534072823	
+
+
+Weight: 0.86
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : <=50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.545650914770446	0.45434908522955403	
+capital-gain > 5119.0
+<=50K	>50K	
+0.014660454007947049	0.985339545992053	
+capital-gain is missing
+<=50K	>50K	
+0.49197195836084173	0.5080280416391582	
+
+
+Weight: 0.36
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.4526942078853656	0.5473057921146345	
+capital-gain > 7073.5
+<=50K	>50K	
+0.007004960814257202	0.9929950391857428	
+capital-gain is missing
+<=50K	>50K	
+0.41740681240001165	0.5825931875999883	
+
+
+Weight: 0.33
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5358476419581782	0.46415235804182187	
+capital-gain > 7073.5
+<=50K	>50K	
+0.009750105285959194	0.9902498947140408	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999997026	0.5000000000002973	
+
+
+Weight: 0.27
+
+Decision Stump
+
+Classifications
+
+age <= 28.5 : <=50K
+age > 28.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 28.5
+<=50K	>50K	
+0.7782501565140804	0.22174984348591958	
+age > 28.5
+<=50K	>50K	
+0.3840135009864457	0.6159864990135543	
+age is missing
+<=50K	>50K	
+0.44124563559428265	0.5587543644057172	
+
+
+Weight: 0.57
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5712643456566081	0.42873565434339184	
+capital-gain > 7073.5
+<=50K	>50K	
+0.01987434399734435	0.9801256560026557	
+capital-gain is missing
+<=50K	>50K	
+0.5436746598757676	0.45632534012423237	
+
+
+Weight: 0.37
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.47899270692878254	0.5210072930712175	
+capital-gain > 7073.5
+<=50K	>50K	
+0.028549221171384268	0.9714507788286157	
+capital-gain is missing
+<=50K	>50K	
+0.4597776734927425	0.5402223265072575	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5192801975886747	0.4807198024113252	
+capital-gain > 7073.5
+<=50K	>50K	
+0.03337758990658682	0.9666224100934132	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999999467	0.5000000000000533	
+
+
+Weight: 0.15
+
+Decision Stump
+
+Classifications
+
+hours-per-week <= 41.5 : <=50K
+hours-per-week > 41.5 : >50K
+hours-per-week is missing : >50K
+
+Class distributions
+
+hours-per-week <= 41.5
+<=50K	>50K	
+0.5442719376525939	0.4557280623474061	
+hours-per-week > 41.5
+<=50K	>50K	
+0.34287356418416753	0.6571264358158324	
+hours-per-week is missing
+<=50K	>50K	
+0.4657202893751173	0.5342797106248827	
+
+
+Weight: 0.36
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : >50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.462945612417323	0.537054387582677	
+capital-gain > 5119.0
+<=50K	>50K	
+0.06302914571435896	0.9369708542856411	
+capital-gain is missing
+<=50K	>50K	
+0.4445741250872697	0.5554258749127302	
+
+
+Weight: 0.22
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : <=50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.5185236608225683	0.4814763391774317	
+capital-gain > 5119.0
+<=50K	>50K	
+0.07752666228856275	0.9224733377114372	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999998603	0.5000000000001397	
+
+
+Weight: 0.14
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1820.5 : >50K
+capital-loss > 1820.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 1820.5
+<=50K	>50K	
+0.48737706781624435	0.5126229321837557	
+capital-loss > 1820.5
+<=50K	>50K	
+0.11377059553652373	0.8862294044634763	
+capital-loss is missing
+<=50K	>50K	
+0.4673257338712095	0.5326742661287905	
+
+
+Weight: 0.13
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1820.5 : <=50K
+capital-loss > 1820.5 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 1820.5
+<=50K	>50K	
+0.5200844689038404	0.4799155310961596	
+capital-loss > 1820.5
+<=50K	>50K	
+0.12764893380214642	0.8723510661978536	
+capital-loss is missing
+<=50K	>50K	
+0.5000000000000518	0.4999999999999481	
+
+
+Weight: 0.15
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.479767058488995	0.520232941511005	
+capital-gain > 7073.5
+<=50K	>50K	
+0.052158789737243555	0.9478412102627564	
+capital-gain is missing
+<=50K	>50K	
+0.4655881069067208	0.5344118930932792	
+
+
+Weight: 0.14
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5142185504624776	0.48578144953752245	
+capital-gain > 7073.5
+<=50K	>50K	
+0.059410895548735194	0.9405891044512649	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999999481	0.500000000000052	
+
+
+Weight: 0.11
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.48664955515009223	0.5133504448499078	
+capital-gain > 7073.5
+<=50K	>50K	
+0.06588278598748634	0.9341172140125137	
+capital-gain is missing
+<=50K	>50K	
+0.4740957460978546	0.5259042539021453	
+
+
+Weight: 0.1
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5125711992100495	0.48742880078995054	
+capital-gain > 7073.5
+<=50K	>50K	
+0.07255996195970038	0.9274400380402996	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999999941	0.5000000000000059	
+
+
+Weight: 0.1
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1820.5 : >50K
+capital-loss > 1820.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 1820.5
+<=50K	>50K	
+0.49351330510018937	0.5064866948998107	
+capital-loss > 1820.5
+<=50K	>50K	
+0.14986477203596935	0.8501352279640306	
+capital-loss is missing
+<=50K	>50K	
+0.47691644408797157	0.5230835559120284	
+
+
+Weight: 0.09
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1820.5 : <=50K
+capital-loss > 1820.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 1820.5
+<=50K	>50K	
+0.5166068075588879	0.48339319244111206	
+capital-loss > 1820.5
+<=50K	>50K	
+0.1620216695293989	0.837978330470601	
+capital-loss is missing
+<=50K	>50K	
+0.4999999999999062	0.5000000000000938	
+
+
+Weight: 0.13
+
+Decision Stump
+
+Classifications
+
+hours-per-week <= 34.5 : <=50K
+hours-per-week > 34.5 : >50K
+hours-per-week is missing : >50K
+
+Class distributions
+
+hours-per-week <= 34.5
+<=50K	>50K	
+0.701638834047745	0.2983611659522551	
+hours-per-week > 34.5
+<=50K	>50K	
+0.44647738707472445	0.5535226129252755	
+hours-per-week is missing
+<=50K	>50K	
+0.4711918151115757	0.5288081848884243	
+
+
+Weight: 0.27
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : <=50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.5394335395332984	0.4605664604667016	
+capital-gain > 5119.0
+<=50K	>50K	
+0.13637427531579738	0.8636257246842026	
+capital-gain is missing
+<=50K	>50K	
+0.5263997950234907	0.47360020497650923	
+
+
+Weight: 0.2
+
+Decision Stump
+
+Classifications
+
+education-num <= 8.5 : <=50K
+education-num > 8.5 : >50K
+education-num is missing : >50K
+
+Class distributions
+
+education-num <= 8.5
+<=50K	>50K	
+0.7183212167919801	0.28167878320801987	
+education-num > 8.5
+<=50K	>50K	
+0.4565058521962403	0.5434941478037597	
+education-num is missing
+<=50K	>50K	
+0.47950692188477034	0.5204930781152297	
+
+
+Weight: 0.24
+
+Decision Stump
+
+Classifications
+
+age <= 36.5 : <=50K
+age > 36.5 : >50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 36.5
+<=50K	>50K	
+0.6218366175773872	0.3781633824226128	
+age > 36.5
+<=50K	>50K	
+0.4758231862822441	0.5241768137177559	
+age is missing
+<=50K	>50K	
+0.5284129206744332	0.4715870793255667	
+
+
+Weight: 0.24
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1820.5 : <=50K
+capital-loss > 1820.5 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 1820.5
+<=50K	>50K	
+0.5591343634960835	0.4408656365039165	
+capital-loss > 1820.5
+<=50K	>50K	
+0.23347113632437372	0.7665288636756263	
+capital-loss is missing
+<=50K	>50K	
+0.5456542335359312	0.4543457664640687	
+
+
+Weight: 0.27
+
+Decision Stump
+
+Classifications
+
+occupation = Exec-managerial : >50K
+occupation != Exec-managerial : <=50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Exec-managerial
+<=50K	>50K	
+0.3489434602661166	0.6510565397338833	
+occupation != Exec-managerial
+<=50K	>50K	
+0.5031919582022957	0.4968080417977044	
+occupation is missing
+<=50K	>50K	
+0.6463401863574476	0.3536598136425524	
+
+
+Weight: 0.13
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.46989387229405377	0.5301061277059462	
+capital-gain > 7073.5
+<=50K	>50K	
+0.11231096644943883	0.8876890335505612	
+capital-gain is missing
+<=50K	>50K	
+0.4609995799316833	0.5390004200683167	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5089362624707722	0.49106373752922783	
+capital-gain > 7073.5
+<=50K	>50K	
+0.1288650952793099	0.8711349047206901	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999999625	0.5000000000000376	
+
+
+Weight: 0.07
+
+Decision Stump
+
+Classifications
+
+relationship = Own-child : <=50K
+relationship != Own-child : >50K
+relationship is missing : >50K
+
+Class distributions
+
+relationship = Own-child
+<=50K	>50K	
+0.7565765916199182	0.24342340838008178	
+relationship != Own-child
+<=50K	>50K	
+0.47090577413354606	0.5290942258664539	
+relationship is missing
+<=50K	>50K	
+0.4833480875431552	0.5166519124568448	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : <=50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.7813301480970917	0.21866985190290833	
+occupation != Farming-fishing
+<=50K	>50K	
+0.5040256207967697	0.49597437920323023	
+occupation is missing
+<=50K	>50K	
+0.6683856775614689	0.331614322438531	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : >50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.7680124863780274	0.23198751362197265	
+occupation != Farming-fishing
+<=50K	>50K	
+0.4849521842116942	0.5150478157883057	
+occupation is missing
+<=50K	>50K	
+0.6512595885261094	0.3487404114738906	
+
+
+Weight: 0.11
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5324439545819919	0.46755604541800805	
+capital-gain > 7073.5
+<=50K	>50K	
+0.1546834262584199	0.8453165737415801	
+capital-gain is missing
+<=50K	>50K	
+0.524252408084035	0.475747591915965	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.9203239779044727	0.07967602209552724	
+age > 21.5
+<=50K	>50K	
+0.4806230871816057	0.5193769128183944	
+age is missing
+<=50K	>50K	
+0.4866430479500584	0.5133569520499416	
+
+
+Weight: 0.1
+
+Decision Stump
+
+Classifications
+
+occupation = Other-service : <=50K
+occupation != Other-service : >50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Other-service
+<=50K	>50K	
+0.7098910164510319	0.2901089835489682	
+occupation != Other-service
+<=50K	>50K	
+0.49469581759941367	0.5053041824005864	
+occupation is missing
+<=50K	>50K	
+0.6116172821866352	0.3883827178133647	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.9133026645806996	0.08669733541930028	
+age > 21.5
+<=50K	>50K	
+0.5224130085591833	0.47758699144081684	
+age is missing
+<=50K	>50K	
+0.5276242647250878	0.47237573527491217	
+
+
+Weight: 0.11
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.9041347187540718	0.09586528124592819	
+age > 21.5
+<=50K	>50K	
+0.4947758057433174	0.5052241942566826	
+age is missing
+<=50K	>50K	
+0.4999999999999654	0.5000000000000345	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+education = Bachelors : <=50K
+education != Bachelors : >50K
+education is missing : <=50K
+
+Class distributions
+
+education = Bachelors
+<=50K	>50K	
+0.6045238871565565	0.39547611284344353	
+education != Bachelors
+<=50K	>50K	
+0.4852728488609793	0.5147271511390206	
+education is missing
+<=50K	>50K	
+0.5100560481287583	0.48994395187124173	
+
+
+Weight: 0.13
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 4243.5 : <=50K
+capital-gain > 4243.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 4243.5
+<=50K	>50K	
+0.5396086059415875	0.46039139405841256	
+capital-gain > 4243.5
+<=50K	>50K	
+0.29884947577577614	0.7011505242242239	
+capital-gain is missing
+<=50K	>50K	
+0.5296994594230218	0.4703005405769783	
+
+
+Weight: 0.19
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8977419162855171	0.10225808371448283	
+age > 21.5
+<=50K	>50K	
+0.48200192588712226	0.5179980741128778	
+age is missing
+<=50K	>50K	
+0.4871397648980276	0.5128602351019724	
+
+
+Weight: 0.09
+
+Decision Stump
+
+Classifications
+
+education-num <= 9.5 : <=50K
+education-num > 9.5 : >50K
+education-num is missing : <=50K
+
+Class distributions
+
+education-num <= 9.5
+<=50K	>50K	
+0.5692751804842681	0.43072481951573194	
+education-num > 9.5
+<=50K	>50K	
+0.4712394085381381	0.5287605914618618	
+education-num is missing
+<=50K	>50K	
+0.5092891122931936	0.4907108877068064	
+
+
+Weight: 0.18
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8823870337542651	0.11761296624573492	
+age > 21.5
+<=50K	>50K	
+0.5150040707140012	0.48499592928599866	
+age is missing
+<=50K	>50K	
+0.5193965902736012	0.48060340972639876	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8740889204863326	0.12591107951366742	
+age > 21.5
+<=50K	>50K	
+0.495602361099506	0.504397638900494	
+age is missing
+<=50K	>50K	
+0.5000000000000455	0.4999999999999546	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : >50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.7349634027734331	0.2650365972265669	
+occupation != Farming-fishing
+<=50K	>50K	
+0.49889096924449	0.50110903075551	
+occupation is missing
+<=50K	>50K	
+0.5680318522280744	0.4319681477719256	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1748.0 : <=50K
+capital-loss > 1748.0 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 1748.0
+<=50K	>50K	
+0.5258769448100189	0.47412305518998105	
+capital-loss > 1748.0
+<=50K	>50K	
+0.3133082468655921	0.6866917531344079	
+capital-loss is missing
+<=50K	>50K	
+0.5176688226328808	0.4823311773671191	
+
+
+Weight: 0.13
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.859397434656051	0.140602565343949	
+age > 21.5
+<=50K	>50K	
+0.4838429620193318	0.5161570379806681	
+age is missing
+<=50K	>50K	
+0.48801079054930513	0.5119892094506948	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+education = Bachelors : <=50K
+education != Bachelors : >50K
+education is missing : <=50K
+
+Class distributions
+
+education = Bachelors
+<=50K	>50K	
+0.585963028905385	0.41403697109461496	
+education != Bachelors
+<=50K	>50K	
+0.4868957442949549	0.5131042557050451	
+education is missing
+<=50K	>50K	
+0.5075459117061882	0.4924540882938117	
+
+
+Weight: 0.11
+
+Decision Stump
+
+Classifications
+
+relationship = Wife : >50K
+relationship != Wife : <=50K
+relationship is missing : <=50K
+
+Class distributions
+
+relationship = Wife
+<=50K	>50K	
+0.3880880106200704	0.6119119893799296	
+relationship != Wife
+<=50K	>50K	
+0.535569796142018	0.464430203857982	
+relationship is missing
+<=50K	>50K	
+0.5241200637303215	0.47587993626967856	
+
+
+Weight: 0.17
+
+Decision Stump
+
+Classifications
+
+occupation = Other-service : <=50K
+occupation != Other-service : >50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Other-service
+<=50K	>50K	
+0.6586400292859977	0.34135997071400226	
+occupation != Other-service
+<=50K	>50K	
+0.4772869806820306	0.5227130193179694	
+occupation is missing
+<=50K	>50K	
+0.5382654413149467	0.46173455868505336	
+
+
+Weight: 0.12
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : <=50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.7288557900927821	0.2711442099072178	
+occupation != Farming-fishing
+<=50K	>50K	
+0.5074217028627586	0.4925782971372414	
+occupation is missing
+<=50K	>50K	
+0.5078882995579782	0.4921117004420218	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : >50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.717566714858721	0.282433285141279	
+occupation != Farming-fishing
+<=50K	>50K	
+0.4933222669194293	0.5066777330805707	
+occupation is missing
+<=50K	>50K	
+0.4937888954785679	0.5062111045214321	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+relationship = Own-child : <=50K
+relationship != Own-child : <=50K
+relationship is missing : <=50K
+
+Class distributions
+
+relationship = Own-child
+<=50K	>50K	
+0.6961058352046736	0.3038941647953263	
+relationship != Own-child
+<=50K	>50K	
+0.5046817122709346	0.49531828772906533	
+relationship is missing
+<=50K	>50K	
+0.5121658253744649	0.4878341746255351	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+relationship = Own-child : <=50K
+relationship != Own-child : >50K
+relationship is missing : <=50K
+
+Class distributions
+
+relationship = Own-child
+<=50K	>50K	
+0.685712291455757	0.31428770854424304	
+relationship != Own-child
+<=50K	>50K	
+0.4925141814205991	0.5074858185794009	
+relationship is missing
+<=50K	>50K	
+0.5000000000000294	0.4999999999999706	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8402343842576447	0.15976561574235532	
+age > 21.5
+<=50K	>50K	
+0.5097735371101668	0.4902264628898332	
+age is missing
+<=50K	>50K	
+0.513287288175698	0.4867127118243019	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8329682166972329	0.16703178330276708	
+age > 21.5
+<=50K	>50K	
+0.4964844227495304	0.5035155772504696	
+age is missing
+<=50K	>50K	
+0.5000000000000001	0.49999999999999994	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.511608685685932	0.488391314314068	
+capital-gain > 7073.5
+<=50K	>50K	
+0.2545563997998685	0.7454436002001316	
+capital-gain is missing
+<=50K	>50K	
+0.5068136247578563	0.49318637524214365	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : >50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.6910632890269968	0.30893671097300324	
+occupation != Farming-fishing
+<=50K	>50K	
+0.4854679906859722	0.5145320093140278	
+occupation is missing
+<=50K	>50K	
+0.4855736929913626	0.5144263070086375	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8316927640724187	0.16830723592758126	
+age > 21.5
+<=50K	>50K	
+0.5065729268201228	0.49342707317987716	
+age is missing
+<=50K	>50K	
+0.5099511011992856	0.4900488988007144	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8260463990461069	0.1739536009538932	
+age > 21.5
+<=50K	>50K	
+0.4966209415529113	0.5033790584470887	
+age is missing
+<=50K	>50K	
+0.5000000000000101	0.4999999999999899	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8221680136201408	0.17783198637985914	
+age > 21.5
+<=50K	>50K	
+0.5033100367902512	0.4966899632097488	
+age is missing
+<=50K	>50K	
+0.5065527489572884	0.4934472510427116	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.8183031259010729	0.1816968740989271	
+age > 21.5
+<=50K	>50K	
+0.49675700647292087	0.5032429935270791	
+age is missing
+<=50K	>50K	
+0.4999999999999891	0.5000000000000109	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+age <= 23.5 : <=50K
+age > 23.5 : <=50K
+age is missing : <=50K
+
+Class distributions
+
+age <= 23.5
+<=50K	>50K	
+0.6988201785895712	0.3011798214104287	
+age > 23.5
+<=50K	>50K	
+0.5009255698573694	0.4990744301426307	
+age is missing
+<=50K	>50K	
+0.5062920984002318	0.49370790159976813	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+age <= 23.5 : <=50K
+age > 23.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 23.5
+<=50K	>50K	
+0.6934963328417362	0.3065036671582639	
+age > 23.5
+<=50K	>50K	
+0.4946333464403606	0.5053666535596395	
+age is missing
+<=50K	>50K	
+0.49999999999998873	0.5000000000000113	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5141472433239385	0.4858527566760616	
+capital-gain > 7073.5
+<=50K	>50K	
+0.2777124830787569	0.722287516921243	
+capital-gain is missing
+<=50K	>50K	
+0.5098842839015723	0.4901157160984277	
+
+
+Weight: 0.07
+
+Decision Stump
+
+Classifications
+
+education-num <= 6.5 : <=50K
+education-num > 6.5 : >50K
+education-num is missing : >50K
+
+Class distributions
+
+education-num <= 6.5
+<=50K	>50K	
+0.6227834600925088	0.3772165399074912	
+education-num > 6.5
+<=50K	>50K	
+0.4850727999007227	0.5149272000992774	
+education-num is missing
+<=50K	>50K	
+0.49262025930068515	0.5073797406993149	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+hours-per-week <= 35.5 : <=50K
+hours-per-week > 35.5 : <=50K
+hours-per-week is missing : <=50K
+
+Class distributions
+
+hours-per-week <= 35.5
+<=50K	>50K	
+0.5957916650539852	0.4042083349460148	
+hours-per-week > 35.5
+<=50K	>50K	
+0.5000446026555478	0.4999553973444522	
+hours-per-week is missing
+<=50K	>50K	
+0.5111939727636478	0.4888060272363522	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+hours-per-week <= 35.5 : <=50K
+hours-per-week > 35.5 : >50K
+hours-per-week is missing : <=50K
+
+Class distributions
+
+hours-per-week <= 35.5
+<=50K	>50K	
+0.5849621081246339	0.41503789187536616	
+hours-per-week > 35.5
+<=50K	>50K	
+0.48885060762521554	0.5111493923747845	
+hours-per-week is missing
+<=50K	>50K	
+0.5000000000000417	0.4999999999999583	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : <=50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.517327562825326	0.48267243717467406	
+capital-loss > 2384.5
+<=50K	>50K	
+0.12901266410349005	0.8709873358965099	
+capital-loss is missing
+<=50K	>50K	
+0.5151622088265577	0.4848377911734423	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+relationship = Own-child : <=50K
+relationship != Own-child : >50K
+relationship is missing : >50K
+
+Class distributions
+
+relationship = Own-child
+<=50K	>50K	
+0.6474757204339774	0.3525242795660226	
+relationship != Own-child
+<=50K	>50K	
+0.490216924645902	0.509783075354098	
+relationship is missing
+<=50K	>50K	
+0.4960719272063828	0.5039280727936173	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-AF-spouse : >50K
+marital-status != Married-AF-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-AF-spouse
+<=50K	>50K	
+0.03458299707275278	0.9654170029272472	
+marital-status != Married-AF-spouse
+<=50K	>50K	
+0.5113053663318614	0.4886946336681386	
+marital-status is missing
+<=50K	>50K	
+0.5098800929883721	0.49011990701162794	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+occupation = Farming-fishing : <=50K
+occupation != Farming-fishing : >50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Farming-fishing
+<=50K	>50K	
+0.6630219381889079	0.33697806181109224	
+occupation != Farming-fishing
+<=50K	>50K	
+0.4929670362831744	0.5070329637168256	
+occupation is missing
+<=50K	>50K	
+0.47871758034481476	0.5212824196551852	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 10585.5 : <=50K
+capital-gain > 10585.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 10585.5
+<=50K	>50K	
+0.5110275797717767	0.48897242022822335	
+capital-gain > 10585.5
+<=50K	>50K	
+0.19824933522034954	0.8017506647796504	
+capital-gain is missing
+<=50K	>50K	
+0.5085799905906399	0.49142000940936015	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 1881.5 : <=50K
+capital-loss > 1881.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 1881.5
+<=50K	>50K	
+0.5007334003007424	0.4992665996992576	
+capital-loss > 1881.5
+<=50K	>50K	
+0.3459416955235994	0.6540583044764006	
+capital-loss is missing
+<=50K	>50K	
+0.4954824064010782	0.5045175935989218	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+age <= 61.5 : >50K
+age > 61.5 : <=50K
+age is missing : >50K
+
+Class distributions
+
+age <= 61.5
+<=50K	>50K	
+0.48233689160329885	0.5176631083967012	
+age > 61.5
+<=50K	>50K	
+0.5932098759723005	0.4067901240276995	
+age is missing
+<=50K	>50K	
+0.4899489953684432	0.5100510046315567	
+
+
+Weight: 0.09
+
+Decision Stump
+
+Classifications
+
+occupation = Machine-op-inspct : <=50K
+occupation != Machine-op-inspct : <=50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Machine-op-inspct
+<=50K	>50K	
+0.6269674589513825	0.37303254104861755	
+occupation != Machine-op-inspct
+<=50K	>50K	
+0.5040569693711582	0.49594303062884176	
+occupation is missing
+<=50K	>50K	
+0.4777091124904311	0.5222908875095691	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.7827614993926263	0.21723850060737365	
+age > 21.5
+<=50K	>50K	
+0.4965308874842816	0.5034691125157185	
+age is missing
+<=50K	>50K	
+0.49922099122533903	0.500779008774661	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+sex = Male : >50K
+sex != Male : <=50K
+sex is missing : <=50K
+
+Class distributions
+
+sex = Male
+<=50K	>50K	
+0.49003485308440636	0.5099651469155937	
+sex != Male
+<=50K	>50K	
+0.5581300700750513	0.4418699299249487	
+sex is missing
+<=50K	>50K	
+0.5052012244486659	0.4947987755513341	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-AF-spouse : >50K
+marital-status != Married-AF-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-AF-spouse
+<=50K	>50K	
+0.03725545175157633	0.9627445482484237	
+marital-status != Married-AF-spouse
+<=50K	>50K	
+0.5181081099777439	0.48189189002225613	
+marital-status is missing
+<=50K	>50K	
+0.5167049902713786	0.4832950097286214	
+
+
+Weight: 0.08
+
+Decision Stump
+
+Classifications
+
+occupation = Machine-op-inspct : <=50K
+occupation != Machine-op-inspct : >50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Machine-op-inspct
+<=50K	>50K	
+0.617766852135958	0.38223314786404206	
+occupation != Machine-op-inspct
+<=50K	>50K	
+0.49100269726007845	0.5089973027399216	
+occupation is missing
+<=50K	>50K	
+0.4823374222423623	0.5176625777576377	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+occupation = Handlers-cleaners : <=50K
+occupation != Handlers-cleaners : <=50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Handlers-cleaners
+<=50K	>50K	
+0.6825728195793835	0.3174271804206165	
+occupation != Handlers-cleaners
+<=50K	>50K	
+0.5066102143974566	0.49338978560254343	
+occupation is missing
+<=50K	>50K	
+0.49739774902143313	0.5026022509785669	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+occupation = Handlers-cleaners : <=50K
+occupation != Handlers-cleaners : >50K
+occupation is missing : <=50K
+
+Class distributions
+
+occupation = Handlers-cleaners
+<=50K	>50K	
+0.6729002015774247	0.3270997984225753	
+occupation != Handlers-cleaners
+<=50K	>50K	
+0.4955384514087293	0.5044615485912707	
+occupation is missing
+<=50K	>50K	
+0.5084691819840871	0.4915308180159129	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+relationship = Wife : >50K
+relationship != Wife : <=50K
+relationship is missing : <=50K
+
+Class distributions
+
+relationship = Wife
+<=50K	>50K	
+0.41105860739759714	0.5889413926024029	
+relationship != Wife
+<=50K	>50K	
+0.5166671784629957	0.4833328215370043	
+relationship is missing
+<=50K	>50K	
+0.5084759795436623	0.4915240204563377	
+
+
+Weight: 0.09
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.4932983757586717	0.5067016242413284	
+capital-gain > 7073.5
+<=50K	>50K	
+0.28271078330763644	0.7172892166923636	
+capital-gain is missing
+<=50K	>50K	
+0.4896375711181518	0.5103624288818481	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5036618218229038	0.49633817817709636	
+capital-gain > 7073.5
+<=50K	>50K	
+0.29119257217588784	0.7088074278241122	
+capital-gain is missing
+<=50K	>50K	
+0.49999999999998435	0.5000000000000155	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : >50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.49497518784751426	0.5050248121524857	
+capital-loss > 2384.5
+<=50K	>50K	
+0.13736166831175017	0.8626383316882498	
+capital-loss is missing
+<=50K	>50K	
+0.4930492255029994	0.5069507744970007	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : <=50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.5019262314493461	0.49807376855065383	
+capital-loss > 2384.5
+<=50K	>50K	
+0.14068970790212626	0.8593102920978737	
+capital-loss is missing
+<=50K	>50K	
+0.500000000000031	0.4999999999999691	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : >50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.4980942548780789	0.5019057451219211	
+capital-loss > 2384.5
+<=50K	>50K	
+0.14255302703039108	0.857446972969609	
+capital-loss is missing
+<=50K	>50K	
+0.49620872312468906	0.5037912768753109	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : <=50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : <=50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.5018855862484094	0.4981144137515906	
+capital-loss > 2384.5
+<=50K	>50K	
+0.14441678623560664	0.8555832137643933	
+capital-loss is missing
+<=50K	>50K	
+0.5000000000000052	0.4999999999999947	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+occupation = Exec-managerial : >50K
+occupation != Exec-managerial : <=50K
+occupation is missing : >50K
+
+Class distributions
+
+occupation = Exec-managerial
+<=50K	>50K	
+0.4352255913666069	0.5647744086333931	
+occupation != Exec-managerial
+<=50K	>50K	
+0.5087496329464243	0.4912503670535757	
+occupation is missing
+<=50K	>50K	
+0.49167083425896135	0.5083291657410387	
+
+
+Weight: 0.07
+
+Decision Stump
+
+Classifications
+
+workclass = Federal-gov : >50K
+workclass != Federal-gov : >50K
+workclass is missing : <=50K
+
+Class distributions
+
+workclass = Federal-gov
+<=50K	>50K	
+0.3525244943108004	0.6474755056891996	
+workclass != Federal-gov
+<=50K	>50K	
+0.49013767273957337	0.5098623272604267	
+workclass is missing
+<=50K	>50K	
+0.5089648407111208	0.4910351592888792	
+
+
+Weight: 0.06
+
+Decision Stump
+
+Classifications
+
+workclass = Federal-gov : >50K
+workclass != Federal-gov : <=50K
+workclass is missing : >50K
+
+Class distributions
+
+workclass = Federal-gov
+<=50K	>50K	
+0.3664789761768108	0.6335210238231893	
+workclass != Federal-gov
+<=50K	>50K	
+0.5052884028267765	0.4947115971732236	
+workclass is missing
+<=50K	>50K	
+0.4938139105943922	0.5061860894056079	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : >50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.4926668684664738	0.5073331315335262	
+capital-loss > 2384.5
+<=50K	>50K	
+0.14483695511372913	0.8551630448862708	
+capital-loss is missing
+<=50K	>50K	
+0.49083143192081946	0.5091685680791805	
+
+
+Weight: 0.04
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : <=50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.5018359302957084	0.4981640697042916	
+capital-loss > 2384.5
+<=50K	>50K	
+0.1494393493459768	0.8505606506540232	
+capital-loss is missing
+<=50K	>50K	
+0.49999999999999184	0.5000000000000081	
+
+
+Weight: 0.01
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : <=50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.5004804482988323	0.4995195517011677	
+capital-gain > 5119.0
+<=50K	>50K	
+0.3278541468822955	0.6721458531177045	
+capital-gain is missing
+<=50K	>50K	
+0.49638513659155664	0.5036148634084433	
+
+
+Weight: 0.02
+
+Decision Stump
+
+Classifications
+
+age <= 21.5 : <=50K
+age > 21.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 21.5
+<=50K	>50K	
+0.7635396391900106	0.2364603608099893	
+age > 21.5
+<=50K	>50K	
+0.4895722170274579	0.5104277829725421	
+age is missing
+<=50K	>50K	
+0.49204753818151264	0.5079524618184874	
+
+
+Weight: 0.05
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-AF-spouse : >50K
+marital-status != Married-AF-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-AF-spouse
+<=50K	>50K	
+0.043817146596960246	0.9561828534030398	
+marital-status != Married-AF-spouse
+<=50K	>50K	
+0.5057705283870352	0.49422947161296493	
+marital-status is missing
+<=50K	>50K	
+0.5045353866517314	0.4954646133482687	
+
+
+Weight: 0.03
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : >50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.4993970376623847	0.5006029623376154	
+capital-loss > 2384.5
+<=50K	>50K	
+0.15170547093267236	0.8482945290673276	
+capital-loss is missing
+<=50K	>50K	
+0.49759740437551486	0.5024025956244851	
+
+
+Weight: 0.01
+
+Decision Stump
+
+Classifications
+
+capital-loss <= 2384.5 : <=50K
+capital-loss > 2384.5 : >50K
+capital-loss is missing : >50K
+
+Class distributions
+
+capital-loss <= 2384.5
+<=50K	>50K	
+0.5017996437152594	0.4982003562847406	
+capital-loss > 2384.5
+<=50K	>50K	
+0.1529463935795028	0.8470536064204972	
+capital-loss is missing
+<=50K	>50K	
+0.49999999999999717	0.5000000000000029	
+
+
+Weight: 0.01
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-AF-spouse : >50K
+marital-status != Married-AF-spouse : >50K
+marital-status is missing : >50K
+
+Class distributions
+
+marital-status = Married-AF-spouse
+<=50K	>50K	
+0.04479901779284526	0.9552009822071548	
+marital-status != Married-AF-spouse
+<=50K	>50K	
+0.4976542924675654	0.5023457075324347	
+marital-status is missing
+<=50K	>50K	
+0.4964560426200116	0.5035439573799885	
+
+
+Weight: 0.01
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-AF-spouse : >50K
+marital-status != Married-AF-spouse : <=50K
+marital-status is missing : >50K
+
+Class distributions
+
+marital-status = Married-AF-spouse
+<=50K	>50K	
+0.04540957062919836	0.9545904293708016	
+marital-status != Married-AF-spouse
+<=50K	>50K	
+0.501198289693497	0.49880171030650294	
+marital-status is missing
+<=50K	>50K	
+0.49999999999999484	0.5000000000000052	
+
+
+Weight: 0.01
+
+Number of performed Iterations: 100
+
+
+Time taken to build model: 2.44 seconds
+
+Time taken to test model on training data: 0.07 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       27836               85.4888 %
+Incorrectly Classified Instances      4725               14.5112 %
+Kappa statistic                          0.57  
+Mean absolute error                      0.1958
+Root mean squared error                  0.3155
+Relative absolute error                 53.5611 %
+Root relative squared error             73.7883 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.940    0.414    0.877      0.940    0.908      0.578    0.910     0.969     <=50K
+                 0.586    0.060    0.757      0.586    0.660      0.578    0.910     0.783     >50K
+Weighted Avg.    0.855    0.329    0.848      0.855    0.848      0.578    0.910     0.924     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23242  1478 |     a = <=50K
+  3247  4594 |     b = >50K
+
+Time taken to test model on test data: 0.03 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13917               85.48   %
+Incorrectly Classified Instances      2364               14.52   %
+Kappa statistic                          0.565 
+Mean absolute error                      0.196 
+Root mean squared error                  0.3155
+Relative absolute error                 53.9632 %
+Root relative squared error             74.2609 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.939    0.416    0.879      0.939    0.908      0.572    0.908     0.969     <=50K
+                 0.584    0.061    0.746      0.584    0.655      0.572    0.908     0.775     >50K
+Weighted Avg.    0.855    0.332    0.848      0.855    0.848      0.572    0.908     0.923     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11671   764 |     a = <=50K
+  1600  2246 |     b = >50K
+

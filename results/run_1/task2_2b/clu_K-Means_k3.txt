@@ -1,0 +1,63 @@
+# K-Means k=3
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.clusterers.SimpleKMeans -N 3 -I 500 -S 10 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_nomissing.arff -c last
+# Elapsed : 0.5s
+
+
+
+=== Clustering stats for training data ===
+
+
+kMeans
+======
+
+Number of iterations: 9
+Within cluster sum of squared errors: 87635.01188446768
+
+Initial starting points (random):
+
+Cluster 0: 52,Local-gov,155141,Doctorate,16,Married-civ-spouse,Prof-specialty,Wife,White,Female,0,0,40,United-States
+Cluster 1: 17,Private,142964,11th,7,Never-married,Other-service,Own-child,White,Male,0,0,20,United-States
+Cluster 2: 44,Private,261497,HS-grad,9,Married-civ-spouse,Handlers-cleaners,Husband,Black,Male,0,0,40,United-States
+
+
+Final cluster centroids:
+                                                           Cluster#
+Attribute                              Full Data                  0                  1                  2
+                                       (32561.0)           (7045.0)           (9890.0)          (15626.0)
+=========================================================================================================
+age                                      38.5816            42.2136            28.1872             43.523
+workclass                                Private            Private            Private            Private
+fnlwgt                               189778.3665        184110.1304        196998.3843        187764.2072
+education                                HS-grad          Bachelors       Some-college            HS-grad
+education-num                            10.0807            10.9275              9.474            10.0829
+marital-status                Married-civ-spouse           Divorced      Never-married Married-civ-spouse
+occupation                        Prof-specialty     Prof-specialty      Other-service       Craft-repair
+relationship                             Husband      Not-in-family      Not-in-family            Husband
+race                                       White              White              White              White
+sex                                         Male             Female               Male               Male
+capital-gain                           1077.6488           934.8944           324.8148          1618.4932
+capital-loss                             87.3038            74.9647            50.8944           115.9112
+hours-per-week                           40.4375            38.5431            36.6883            43.6645
+native-country                     United-States      United-States      United-States      United-States
+
+
+Clustered Instances
+
+0       7045 ( 22%)
+1       9890 ( 30%)
+2      15626 ( 48%)
+
+
+Class attribute: income
+Classes to Clusters:
+
+    0    1    2  <-- assigned to cluster
+ 5926 9460 9334 | <=50K
+ 1119  430 6292 | >50K
+
+Cluster 0 <-- No class
+Cluster 1 <-- <=50K
+Cluster 2 <-- >50K
+
+Incorrectly clustered instances :	16809.0	 51.6231 %
+

@@ -1,0 +1,47 @@
+# Apriori_focused  support>=0.02  confidence>=0.50
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.associations.Apriori -N 20 -M 0.02 -C 0.50 -D 0.01 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_assoc_focused.arff
+# Elapsed : 0.6s
+
+
+Apriori
+=======
+
+Minimum support: 0.66 (21490 instances)
+Minimum metric <confidence>: 0.5
+Number of cycles performed: 34
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 5
+
+Size of set of large itemsets L(2): 6
+
+Size of set of large itemsets L(3): 2
+
+Best rules found:
+
+ 1. income=<=50K 24720 ==> capital-gain='(-inf-19999.8]' 24712    <conf:(1)> lift:(1.01) lev:(0.01) [184] conv:(21.34)
+ 2. capital-loss='(-inf-871.2]' income=<=50K 24000 ==> capital-gain='(-inf-19999.8]' 23992    <conf:(1)> lift:(1.01) lev:(0.01) [178] conv:(20.72)
+ 3. workclass=Private 22696 ==> capital-gain='(-inf-19999.8]' 22569    <conf:(0.99)> lift:(1) lev:(0) [49] conv:(1.38)
+ 4. workclass=Private capital-loss='(-inf-871.2]' 21734 ==> capital-gain='(-inf-19999.8]' 21607    <conf:(0.99)> lift:(1) lev:(0) [41] conv:(1.32)
+ 5. capital-loss='(-inf-871.2]' 31070 ==> capital-gain='(-inf-19999.8]' 30817    <conf:(0.99)> lift:(1) lev:(-0) [-11] conv:(0.95)
+ 6. sex=Male 21790 ==> capital-gain='(-inf-19999.8]' 21580    <conf:(0.99)> lift:(1) lev:(-0) [-40] conv:(0.8)
+ 7. income=<=50K 24720 ==> capital-loss='(-inf-871.2]' 24000    <conf:(0.97)> lift:(1.02) lev:(0.01) [411] conv:(1.57)
+ 8. capital-gain='(-inf-19999.8]' income=<=50K 24712 ==> capital-loss='(-inf-871.2]' 23992    <conf:(0.97)> lift:(1.02) lev:(0.01) [411] conv:(1.57)
+ 9. income=<=50K 24720 ==> capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 23992    <conf:(0.97)> lift:(1.03) lev:(0.02) [596] conv:(1.82)
+10. workclass=Private 22696 ==> capital-loss='(-inf-871.2]' 21734    <conf:(0.96)> lift:(1) lev:(0) [77] conv:(1.08)
+11. workclass=Private capital-gain='(-inf-19999.8]' 22569 ==> capital-loss='(-inf-871.2]' 21607    <conf:(0.96)> lift:(1) lev:(0) [71] conv:(1.07)
+12. capital-gain='(-inf-19999.8]' 32308 ==> capital-loss='(-inf-871.2]' 30817    <conf:(0.95)> lift:(1) lev:(-0) [-11] conv:(0.99)
+13. workclass=Private 22696 ==> capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 21607    <conf:(0.95)> lift:(1.01) lev:(0) [126] conv:(1.12)
+14. capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 30817 ==> income=<=50K 23992    <conf:(0.78)> lift:(1.03) lev:(0.02) [596] conv:(1.09)
+15. capital-loss='(-inf-871.2]' 31070 ==> income=<=50K 24000    <conf:(0.77)> lift:(1.02) lev:(0.01) [411] conv:(1.06)
+16. capital-loss='(-inf-871.2]' 31070 ==> capital-gain='(-inf-19999.8]' income=<=50K 23992    <conf:(0.77)> lift:(1.02) lev:(0.01) [411] conv:(1.06)
+17. capital-gain='(-inf-19999.8]' 32308 ==> income=<=50K 24712    <conf:(0.76)> lift:(1.01) lev:(0.01) [184] conv:(1.02)
+18. capital-gain='(-inf-19999.8]' 32308 ==> capital-loss='(-inf-871.2]' income=<=50K 23992    <conf:(0.74)> lift:(1.01) lev:(0.01) [178] conv:(1.02)
+19. capital-gain='(-inf-19999.8]' capital-loss='(-inf-871.2]' 30817 ==> workclass=Private 21607    <conf:(0.7)> lift:(1.01) lev:(0) [126] conv:(1.01)
+20. capital-loss='(-inf-871.2]' 31070 ==> workclass=Private 21734    <conf:(0.7)> lift:(1) lev:(0) [77] conv:(1.01)
+
+=== Evaluation ===
+
+Elapsed time: 0.466s
+

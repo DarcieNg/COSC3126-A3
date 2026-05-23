@@ -1,0 +1,87 @@
+# clf_baseline_OneR
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.rules.OneR -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 0.7s
+
+
+=== Classifier model (full training set) ===
+
+capital-gain:
+	< 3048.0	-> <=50K
+	< 3120.0	-> >50K
+	< 4243.5	-> <=50K
+	< 4401.0	-> >50K
+	< 4668.5	-> <=50K
+	< 4826.0	-> >50K
+	< 4932.5	-> <=50K
+	< 4973.5	-> >50K
+	< 5119.0	-> <=50K
+	< 5316.5	-> >50K
+	< 5505.5	-> <=50K
+	< 6457.5	-> >50K
+	< 7073.5	-> <=50K
+	< 10543.0	-> >50K
+	< 10585.5	-> <=50K
+	< 30961.5	-> >50K
+	< 70654.5	-> <=50K
+	>= 70654.5	-> >50K
+(26360/32561 instances correct)
+
+
+Time taken to build model: 0.16 seconds
+
+Time taken to test model on training data: 0.07 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       26360               80.9557 %
+Incorrectly Classified Instances      6201               19.0443 %
+Kappa statistic                          0.2892
+Mean absolute error                      0.1904
+Root mean squared error                  0.4364
+Relative absolute error                 52.0835 %
+Root relative squared error            102.0633 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.999    0.787    0.800      0.999    0.888      0.407    0.606     0.800     <=50K
+                 0.213    0.001    0.981      0.213    0.350      0.407    0.606     0.399     >50K
+Weighted Avg.    0.810    0.598    0.844      0.810    0.759      0.407    0.606     0.703     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 24688    32 |     a = <=50K
+  6169  1672 |     b = >50K
+
+Time taken to test model on test data: 0.02 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13228               81.2481 %
+Incorrectly Classified Instances      3053               18.7519 %
+Kappa statistic                          0.2867
+Mean absolute error                      0.1875
+Root mean squared error                  0.433 
+Relative absolute error                 51.6193 %
+Root relative squared error            101.9415 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.999    0.790    0.803      0.999    0.891      0.405    0.604     0.803     <=50K
+                 0.210    0.001    0.982      0.210    0.346      0.405    0.604     0.393     >50K
+Weighted Avg.    0.812    0.604    0.846      0.812    0.762      0.405    0.604     0.706     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 12420    15 |     a = <=50K
+  3038   808 |     b = >50K
+

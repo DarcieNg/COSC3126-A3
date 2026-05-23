@@ -1,0 +1,113 @@
+# Step 2 — CFS + BestFirst + Random Forest (AttributeSelectedClassifier)
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.meta.AttributeSelectedClassifier -E weka.attributeSelection.CfsSubsetEval -S weka.attributeSelection.BestFirst -D 1 -N 5 -W weka.classifiers.trees.RandomForest -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last -- -I 100 -num-slots 0
+# Elapsed : 2.4s
+
+
+Options: -E weka.attributeSelection.CfsSubsetEval -S "weka.attributeSelection.BestFirst -D 1 -N 5" -W weka.classifiers.trees.RandomForest -- -I 100 -num-slots 0 
+
+=== Classifier model (full training set) ===
+
+AttributeSelectedClassifier:
+
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Best first.
+	Start set: no attributes
+	Search direction: forward
+	Stale search after 5 node expansions
+	Total number of subsets evaluated: 100
+	Merit of best subset found:    0.211
+
+Attribute Subset Evaluator (supervised, Class (nominal): 15 income):
+	CFS Subset Evaluator
+	Including locally predictive attributes
+
+Selected attributes: 5,6,8,11,12 : 5
+                     education-num
+                     marital-status
+                     relationship
+                     capital-gain
+                     capital-loss
+
+
+Header of reduced data:
+@relation 'adult_train-weka.filters.unsupervised.attribute.Remove-V-R5-6,8,11-12,15'
+
+@attribute education-num numeric
+@attribute marital-status {Divorced,Married-AF-spouse,Married-civ-spouse,Married-spouse-absent,Never-married,Separated,Widowed}
+@attribute relationship {Husband,Not-in-family,Other-relative,Own-child,Unmarried,Wife}
+@attribute capital-gain numeric
+@attribute capital-loss numeric
+@attribute income {<=50K,>50K}
+
+@data
+
+
+Classifier Model
+RandomForest
+
+Bagging with 100 iterations and base learner
+
+weka.classifiers.trees.RandomTree -K 0 -M 1.0 -V 0.001 -S 1 -do-not-check-capabilities
+
+Time taken to build model: 1.06 seconds
+
+Time taken to test model on training data: 0.63 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       28118               86.3548 %
+Incorrectly Classified Instances      4443               13.6452 %
+Kappa statistic                          0.5907
+Mean absolute error                      0.1916
+Root mean squared error                  0.3085
+Relative absolute error                 52.3975 %
+Root relative squared error             72.1412 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.951    0.413    0.879      0.951    0.914      0.601    0.914     0.967     <=50K
+                 0.587    0.049    0.792      0.587    0.675      0.601    0.914     0.786     >50K
+Weighted Avg.    0.864    0.325    0.858      0.864    0.856      0.601    0.914     0.924     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23512  1208 |     a = <=50K
+  3235  4606 |     b = >50K
+
+Time taken to test model on test data: 0.41 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13990               85.9284 %
+Incorrectly Classified Instances      2291               14.0716 %
+Kappa statistic                          0.5715
+Mean absolute error                      0.1952
+Root mean squared error                  0.3131
+Relative absolute error                 53.7201 %
+Root relative squared error             73.7143 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.948    0.428    0.877      0.948    0.911      0.582    0.905     0.963     <=50K
+                 0.572    0.052    0.773      0.572    0.658      0.582    0.905     0.767     >50K
+Weighted Avg.    0.859    0.339    0.853      0.859    0.851      0.582    0.905     0.916     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11790   645 |     a = <=50K
+  1646  2200 |     b = >50K
+

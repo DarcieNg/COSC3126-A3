@@ -1,0 +1,114 @@
+# BayesNet  [K2]
+# Command : java -Xmx2g -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.bayes.BayesNet -D -Q weka.classifiers.bayes.net.search.local.K2 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 0.8s
+
+
+Options: -D -Q weka.classifiers.bayes.net.search.local.K2 
+
+=== Classifier model (full training set) ===
+
+Bayes Network Classifier
+not using ADTree
+#attributes=15 #classindex=14
+Network structure (nodes followed by parents)
+age(9): income 
+workclass(9): income age 
+fnlwgt(1): income 
+education(16): income age 
+education-num(7): income education 
+marital-status(7): income age 
+occupation(15): income education-num workclass 
+relationship(6): income marital-status age 
+race(5): income relationship marital-status 
+sex(2): income relationship occupation marital-status 
+capital-gain(15): income relationship 
+capital-loss(15): income 
+hours-per-week(6): income age sex workclass 
+native-country(42): income race 
+income(2): 
+LogScore Bayes: -405261.45571231
+LogScore BDeu: -453583.4910290865
+LogScore MDL: -444608.586986685
+LogScore ENTROPY: -408515.89819317317
+LogScore AIC: -415462.89819317305
+
+
+Time taken to build model: 0.35 seconds
+
+Time taken to test model on training data: 0.1 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       28479               87.4635 %
+Incorrectly Classified Instances      4082               12.5365 %
+Kappa statistic                          0.6429
+Mean absolute error                      0.1688
+Root mean squared error                  0.2944
+Relative absolute error                 46.1534 %
+Root relative squared error             68.8621 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.936    0.319    0.903      0.936    0.919      0.645    0.932     0.977     <=50K
+                 0.681    0.064    0.771      0.681    0.724      0.645    0.932     0.836     >50K
+Weighted Avg.    0.875    0.257    0.871      0.875    0.872      0.645    0.932     0.943     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23137  1583 |     a = <=50K
+  2499  5342 |     b = >50K
+
+Time taken to test model on test data: 0.04 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       14024               86.1372 %
+Incorrectly Classified Instances      2257               13.8628 %
+Kappa statistic                          0.5997
+Mean absolute error                      0.1777
+Root mean squared error                  0.3076
+Relative absolute error                 48.9036 %
+Root relative squared error             72.4087 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.927    0.352    0.895      0.927    0.911      0.602    0.917     0.972     <=50K
+                 0.648    0.073    0.734      0.648    0.688      0.602    0.917     0.804     >50K
+Weighted Avg.    0.861    0.286    0.857      0.861    0.858      0.602    0.917     0.933     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11531   904 |     a = <=50K
+  1353  2493 |     b = >50K
+
+java.lang.reflect.InaccessibleObjectException: Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @2be94b0f
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Method.java:182)
+	at java.base/java.lang.reflect.Method.setAccessible(Method.java:176)
+	at weka.core.WekaPackageClassLoaderManager.injectClasses(WekaPackageClassLoaderManager.java:792)
+	at weka.core.WekaPackageClassLoaderManager.injectAllClassesInFromStream(WekaPackageClassLoaderManager.java:690)
+	at weka.core.WekaPackageClassLoaderManager.injectMTJCoreClasses(WekaPackageClassLoaderManager.java:118)
+	at weka.core.WekaPackageManager.<clinit>(WekaPackageManager.java:255)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:241)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:184)
+	at weka.core.Utils.readProperties(Utils.java:183)
+	at weka.core.Capabilities.<clinit>(Capabilities.java:104)
+	at weka.classifiers.AbstractClassifier.getCapabilities(AbstractClassifier.java:509)
+	at weka.classifiers.bayes.BayesNet.getCapabilities(BayesNet.java:172)
+	at weka.classifiers.bayes.BayesNet.buildClassifier(BayesNet.java:200)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.bayes.BayesNet.main(BayesNet.java:940)

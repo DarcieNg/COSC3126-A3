@@ -1,0 +1,124 @@
+# Step 3 — CFS + BestFirst + BayesNet K2 (AttributeSelectedClassifier)
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.meta.AttributeSelectedClassifier -E weka.attributeSelection.CfsSubsetEval -S weka.attributeSelection.BestFirst -D 1 -N 5 -W weka.classifiers.bayes.BayesNet -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last -- -D -Q weka.classifiers.bayes.net.search.local.K2
+# Elapsed : 0.9s
+
+
+Options: -E weka.attributeSelection.CfsSubsetEval -S "weka.attributeSelection.BestFirst -D 1 -N 5" -W weka.classifiers.bayes.BayesNet -- -D -Q weka.classifiers.bayes.net.search.local.K2 
+
+=== Classifier model (full training set) ===
+
+AttributeSelectedClassifier:
+
+
+
+=== Attribute Selection on all input data ===
+
+Search Method:
+	Best first.
+	Start set: no attributes
+	Search direction: forward
+	Stale search after 5 node expansions
+	Total number of subsets evaluated: 100
+	Merit of best subset found:    0.211
+
+Attribute Subset Evaluator (supervised, Class (nominal): 15 income):
+	CFS Subset Evaluator
+	Including locally predictive attributes
+
+Selected attributes: 5,6,8,11,12 : 5
+                     education-num
+                     marital-status
+                     relationship
+                     capital-gain
+                     capital-loss
+
+
+Header of reduced data:
+@relation 'adult_train-weka.filters.unsupervised.attribute.Remove-V-R5-6,8,11-12,15'
+
+@attribute education-num numeric
+@attribute marital-status {Divorced,Married-AF-spouse,Married-civ-spouse,Married-spouse-absent,Never-married,Separated,Widowed}
+@attribute relationship {Husband,Not-in-family,Other-relative,Own-child,Unmarried,Wife}
+@attribute capital-gain numeric
+@attribute capital-loss numeric
+@attribute income {<=50K,>50K}
+
+@data
+
+
+Classifier Model
+Bayes Network Classifier
+not using ADTree
+#attributes=6 #classindex=5
+Network structure (nodes followed by parents)
+education-num(7): income 
+marital-status(7): income education-num 
+relationship(6): income marital-status education-num 
+capital-gain(15): income relationship 
+capital-loss(15): income 
+income(2): 
+LogScore Bayes: -153263.05059042262
+LogScore BDeu: -157687.81145315242
+LogScore MDL: -157443.52439177444
+LogScore ENTROPY: -153375.4985784277
+LogScore AIC: -154158.4985784277
+
+
+Time taken to build model: 0.49 seconds
+
+Time taken to test model on training data: 0.08 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       28012               86.0293 %
+Incorrectly Classified Instances      4549               13.9707 %
+Kappa statistic                          0.5787
+Mean absolute error                      0.1927
+Root mean squared error                  0.3122
+Relative absolute error                 52.7142 %
+Root relative squared error             73.0121 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.951    0.426    0.875      0.951    0.912      0.590    0.909     0.965     <=50K
+                 0.574    0.049    0.789      0.574    0.664      0.590    0.909     0.775     >50K
+Weighted Avg.    0.860    0.336    0.855      0.860    0.852      0.590    0.909     0.919     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23515  1205 |     a = <=50K
+  3344  4497 |     b = >50K
+
+Time taken to test model on test data: 0.03 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       14018               86.1004 %
+Incorrectly Classified Instances      2263               13.8996 %
+Kappa statistic                          0.5748
+Mean absolute error                      0.1924
+Root mean squared error                  0.3117
+Relative absolute error                 52.9663 %
+Root relative squared error             73.3737 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.951    0.430    0.877      0.951    0.913      0.586    0.907     0.964     <=50K
+                 0.570    0.049    0.783      0.570    0.659      0.586    0.907     0.768     >50K
+Weighted Avg.    0.861    0.340    0.855      0.861    0.853      0.586    0.907     0.918     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11827   608 |     a = <=50K
+  1655  2191 |     b = >50K
+

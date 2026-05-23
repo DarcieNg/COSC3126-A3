@@ -1,0 +1,326 @@
+# AdaBoost_DS  [I10]
+# Command : java -Xmx2g -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.classifiers.meta.AdaBoostM1 -W weka.classifiers.trees.DecisionStump -I 10 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train.arff -T /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_test.arff -c last
+# Elapsed : 0.8s
+
+
+Options: -W weka.classifiers.trees.DecisionStump -I 10 
+
+=== Classifier model (full training set) ===
+
+AdaBoostM1: Base classifiers and their weights: 
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-civ-spouse : <=50K
+marital-status != Married-civ-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-civ-spouse
+<=50K	>50K	
+0.5531517094017094	0.4468482905982906	
+marital-status != Married-civ-spouse
+<=50K	>50K	
+0.934660221779926	0.06533977822007393	
+marital-status is missing
+<=50K	>50K	
+0.7591904425539756	0.2408095574460244	
+
+
+Weight: 1.15
+
+Decision Stump
+
+Classifications
+
+marital-status = Married-civ-spouse : >50K
+marital-status != Married-civ-spouse : <=50K
+marital-status is missing : <=50K
+
+Class distributions
+
+marital-status = Married-civ-spouse
+<=50K	>50K	
+0.28194521387011195	0.718054786129888	
+marital-status != Married-civ-spouse
+<=50K	>50K	
+0.8194071138615403	0.18059288613845967	
+marital-status is missing
+<=50K	>50K	
+0.5000000000000437	0.49999999999995615	
+
+
+Weight: 1.15
+
+Decision Stump
+
+Classifications
+
+education-num <= 12.5 : <=50K
+education-num > 12.5 : >50K
+education-num is missing : <=50K
+
+Class distributions
+
+education-num <= 12.5
+<=50K	>50K	
+0.6975267869413037	0.30247321305869646	
+education-num > 12.5
+<=50K	>50K	
+0.2870087596030914	0.7129912403969086	
+education-num is missing
+<=50K	>50K	
+0.5668304946592718	0.43316950534072823	
+
+
+Weight: 0.86
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 5119.0 : <=50K
+capital-gain > 5119.0 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 5119.0
+<=50K	>50K	
+0.545650914770446	0.45434908522955403	
+capital-gain > 5119.0
+<=50K	>50K	
+0.014660454007947049	0.985339545992053	
+capital-gain is missing
+<=50K	>50K	
+0.49197195836084173	0.5080280416391582	
+
+
+Weight: 0.36
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.4526942078853656	0.5473057921146345	
+capital-gain > 7073.5
+<=50K	>50K	
+0.007004960814257202	0.9929950391857428	
+capital-gain is missing
+<=50K	>50K	
+0.41740681240001165	0.5825931875999883	
+
+
+Weight: 0.33
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5358476419581782	0.46415235804182187	
+capital-gain > 7073.5
+<=50K	>50K	
+0.009750105285959194	0.9902498947140408	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999997026	0.5000000000002973	
+
+
+Weight: 0.27
+
+Decision Stump
+
+Classifications
+
+age <= 28.5 : <=50K
+age > 28.5 : >50K
+age is missing : >50K
+
+Class distributions
+
+age <= 28.5
+<=50K	>50K	
+0.7782501565140804	0.22174984348591958	
+age > 28.5
+<=50K	>50K	
+0.3840135009864457	0.6159864990135543	
+age is missing
+<=50K	>50K	
+0.44124563559428265	0.5587543644057172	
+
+
+Weight: 0.57
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : <=50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5712643456566081	0.42873565434339184	
+capital-gain > 7073.5
+<=50K	>50K	
+0.01987434399734435	0.9801256560026557	
+capital-gain is missing
+<=50K	>50K	
+0.5436746598757676	0.45632534012423237	
+
+
+Weight: 0.37
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : >50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.47899270692878254	0.5210072930712175	
+capital-gain > 7073.5
+<=50K	>50K	
+0.028549221171384268	0.9714507788286157	
+capital-gain is missing
+<=50K	>50K	
+0.4597776734927425	0.5402223265072575	
+
+
+Weight: 0.16
+
+Decision Stump
+
+Classifications
+
+capital-gain <= 7073.5 : <=50K
+capital-gain > 7073.5 : >50K
+capital-gain is missing : >50K
+
+Class distributions
+
+capital-gain <= 7073.5
+<=50K	>50K	
+0.5192801975886747	0.4807198024113252	
+capital-gain > 7073.5
+<=50K	>50K	
+0.03337758990658682	0.9666224100934132	
+capital-gain is missing
+<=50K	>50K	
+0.4999999999999467	0.5000000000000533	
+
+
+Weight: 0.15
+
+Number of performed Iterations: 10
+
+
+Time taken to build model: 0.46 seconds
+
+Time taken to test model on training data: 0.05 seconds
+
+=== Error on training data ===
+
+Correctly Classified Instances       27327               83.9256 %
+Incorrectly Classified Instances      5234               16.0744 %
+Kappa statistic                          0.4943
+Mean absolute error                      0.2278
+Root mean squared error                  0.3397
+Relative absolute error                 62.2967 %
+Root relative squared error             79.4469 %
+Total Number of Instances            32561     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.955    0.525    0.851      0.955    0.900      0.516    0.872     0.941     <=50K
+                 0.475    0.045    0.769      0.475    0.587      0.516    0.872     0.654     >50K
+Weighted Avg.    0.839    0.410    0.832      0.839    0.825      0.516    0.872     0.872     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 23604  1116 |     a = <=50K
+  4118  3723 |     b = >50K
+
+Time taken to test model on test data: 0.02 seconds
+
+=== Error on test data ===
+
+Correctly Classified Instances       13688               84.0735 %
+Incorrectly Classified Instances      2593               15.9265 %
+Kappa statistic                          0.4909
+Mean absolute error                      0.2267
+Root mean squared error                  0.3382
+Relative absolute error                 62.4047 %
+Root relative squared error             79.6045 %
+Total Number of Instances            16281     
+
+
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.955    0.530    0.854      0.955    0.902      0.513    0.872     0.942     <=50K
+                 0.470    0.045    0.765      0.470    0.583      0.513    0.872     0.648     >50K
+Weighted Avg.    0.841    0.415    0.833      0.841    0.826      0.513    0.872     0.873     
+
+
+=== Confusion Matrix ===
+
+     a     b   <-- classified as
+ 11879   556 |     a = <=50K
+  2037  1809 |     b = >50K
+
+java.lang.reflect.InaccessibleObjectException: Unable to make protected final java.lang.Class java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) throws java.lang.ClassFormatError accessible: module java.base does not "opens java.lang" to unnamed module @6842775d
+	at java.base/java.lang.reflect.AccessibleObject.throwInaccessibleObjectException(AccessibleObject.java:353)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:329)
+	at java.base/java.lang.reflect.AccessibleObject.checkCanSetAccessible(AccessibleObject.java:277)
+	at java.base/java.lang.reflect.Method.checkCanSetAccessible(Method.java:182)
+	at java.base/java.lang.reflect.Method.setAccessible(Method.java:176)
+	at weka.core.WekaPackageClassLoaderManager.injectClasses(WekaPackageClassLoaderManager.java:792)
+	at weka.core.WekaPackageClassLoaderManager.injectAllClassesInFromStream(WekaPackageClassLoaderManager.java:690)
+	at weka.core.WekaPackageClassLoaderManager.injectMTJCoreClasses(WekaPackageClassLoaderManager.java:118)
+	at weka.core.WekaPackageManager.<clinit>(WekaPackageManager.java:255)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:241)
+	at weka.core.ResourceUtils.readProperties(ResourceUtils.java:184)
+	at weka.core.Utils.readProperties(Utils.java:183)
+	at weka.core.Capabilities.<clinit>(Capabilities.java:104)
+	at weka.classifiers.AbstractClassifier.getCapabilities(AbstractClassifier.java:509)
+	at weka.classifiers.trees.DecisionStump.getCapabilities(DecisionStump.java:100)
+	at weka.classifiers.SingleClassifierEnhancer.getCapabilities(SingleClassifierEnhancer.java:164)
+	at weka.classifiers.meta.AdaBoostM1.getCapabilities(AdaBoostM1.java:471)
+	at weka.classifiers.meta.AdaBoostM1.initializeClassifier(AdaBoostM1.java:524)
+	at weka.classifiers.meta.AdaBoostM1.buildClassifier(AdaBoostM1.java:494)
+	at weka.classifiers.evaluation.Evaluation.evaluateModel(Evaluation.java:1632)
+	at weka.classifiers.Evaluation.evaluateModel(Evaluation.java:668)
+	at weka.classifiers.AbstractClassifier.runClassifier(AbstractClassifier.java:141)
+	at weka.classifiers.meta.AdaBoostM1.main(AdaBoostM1.java:888)

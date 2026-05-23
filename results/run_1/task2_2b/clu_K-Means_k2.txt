@@ -1,0 +1,60 @@
+# K-Means k=2
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.clusterers.SimpleKMeans -N 2 -I 500 -S 10 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_nomissing.arff -c last
+# Elapsed : 0.6s
+
+
+
+=== Clustering stats for training data ===
+
+
+kMeans
+======
+
+Number of iterations: 12
+Within cluster sum of squared errors: 93812.59905008419
+
+Initial starting points (random):
+
+Cluster 0: 52,Local-gov,155141,Doctorate,16,Married-civ-spouse,Prof-specialty,Wife,White,Female,0,0,40,United-States
+Cluster 1: 17,Private,142964,11th,7,Never-married,Other-service,Own-child,White,Male,0,0,20,United-States
+
+
+Final cluster centroids:
+                                                           Cluster#
+Attribute                              Full Data                  0                  1
+                                       (32561.0)          (17283.0)          (15278.0)
+======================================================================================
+age                                      38.5816            43.5163            32.9994
+workclass                                Private            Private            Private
+fnlwgt                               189778.3665        186780.8622        193169.2467
+education                                HS-grad            HS-grad            HS-grad
+education-num                            10.0807            10.3612             9.7633
+marital-status                Married-civ-spouse Married-civ-spouse      Never-married
+occupation                        Prof-specialty     Prof-specialty       Adm-clerical
+relationship                             Husband            Husband      Not-in-family
+race                                       White              White              White
+sex                                         Male               Male             Female
+capital-gain                           1077.6488          1685.4984           390.0285
+capital-loss                             87.3038           118.3749            52.1552
+hours-per-week                           40.4375            43.4101            37.0747
+native-country                     United-States      United-States      United-States
+
+
+Clustered Instances
+
+0      17283 ( 53%)
+1      15278 ( 47%)
+
+
+Class attribute: income
+Classes to Clusters:
+
+     0     1  <-- assigned to cluster
+ 10393 14327 | <=50K
+  6890   951 | >50K
+
+Cluster 0 <-- >50K
+Cluster 1 <-- <=50K
+
+Incorrectly clustered instances :	11344.0	 34.8392 %
+

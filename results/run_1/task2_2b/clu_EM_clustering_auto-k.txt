@@ -1,0 +1,183 @@
+# EM clustering auto-k
+# Command : java -Xmx2g --add-opens java.base/java.lang=ALL-UNNAMED -cp /Users/duong/Desktop/weka-3.9.6.app/Contents/app/weka.jar weka.clusterers.EM -I 100 -N -1 -M 1.0E-6 -S 100 -t /Users/duong/Desktop/PostGrad/RMIT/COSC3126-Data-Mining/Assignment/A3/A3-26S1-Specification-update/adult/data/converted/adult_train_nomissing.arff -c last
+# Elapsed : 15.7s
+
+
+
+=== Clustering stats for training data ===
+
+
+EM
+==
+
+Number of clusters selected by cross validation: 2
+Number of iterations performed: 3
+
+
+                                   Cluster
+Attribute                                0           1
+                                    (0.55)      (0.45)
+=======================================================
+age
+  mean                              34.6295       43.44
+  std. dev.                         13.4989     12.1642
+
+workclass
+  ?                                       1           1
+  Federal-gov                      478.1929    483.8071
+  Local-gov                       1100.9134    994.0866
+  Never-worked                            8           1
+  Private                         14466.275   10067.725
+  Self-emp-inc                     285.4267    832.5733
+  Self-emp-not-inc                 890.1727   1652.8273
+  State-gov                        724.0717    575.9283
+  Without-pay                       10.0381      5.9619
+  [total]                        17964.0906  14614.9094
+fnlwgt
+  mean                          192103.2012 186920.4399
+  std. dev.                     107486.6759 103043.8145
+
+education
+  10th                             595.6578    339.3422
+  11th                             831.5867    345.4133
+  12th                             320.3708    114.6292
+  1st-4th                           96.1841     73.8159
+  5th-6th                          180.6607    154.3393
+  7th-8th                          301.9752    346.0248
+  9th                              301.8844    214.1156
+  Assoc-acdm                       634.5024    434.4976
+  Assoc-voc                        725.6804    658.3196
+  Bachelors                        2594.054    2762.946
+  Doctorate                        111.8761    303.1239
+  HS-grad                         5857.8667   4645.1333
+  Masters                           677.811    1047.189
+  Preschool                         35.0351     17.9649
+  Prof-school                      138.0253    439.9747
+  Some-college                    4567.9198   2725.0802
+  [total]                        17971.0906  14621.9094
+education-num
+  mean                               9.8233     10.3971
+  std. dev.                          2.4115      2.7248
+
+marital-status
+  Divorced                        4064.2809    380.7191
+  Married-AF-spouse                 15.1513      9.8487
+  Married-civ-spouse              1527.3225  13450.6775
+  Married-spouse-absent            389.6967     30.3033
+  Never-married                  10086.9415    598.0585
+  Separated                        959.6591     67.3409
+  Widowed                          919.0385     75.9615
+  [total]                        17962.0906  14612.9094
+occupation
+  ?                                       1           1
+  Adm-clerical                    2972.2438    799.7562
+  Armed-Forces                        8.019       2.981
+  Craft-repair                    1474.2605   2626.7395
+  Exec-managerial                 1640.6794   2427.3206
+  Farming-fishing                  416.7143    579.2857
+  Handlers-cleaners                907.3139    464.6861
+  Machine-op-inspct               1055.8928    948.1072
+  Other-service                    2706.058     590.942
+  Priv-house-serv                  145.4057      5.5943
+  Prof-specialty                  3282.4894   2702.5106
+  Protective-serv                   259.718     391.282
+  Sales                           1991.4718   1660.5282
+  Tech-support                     517.9497    412.0503
+  Transport-moving                 590.8741   1008.1259
+  [total]                        17970.0906  14620.9094
+relationship
+  Husband                           53.1376  13141.8624
+  Not-in-family                   7554.0373    752.9627
+  Other-relative                   931.9061     51.0939
+  Own-child                       4898.2873    171.7127
+  Unmarried                       3245.6382    202.3618
+  Wife                            1278.0841    291.9159
+  [total]                        17961.0906  14611.9094
+race
+  Amer-Indian-Eskimo               205.6555    107.3445
+  Asian-Pac-Islander               581.6589    459.3411
+  Black                           2322.2368    803.7632
+  Other                            183.8518     89.1482
+  White                          14666.6876  13151.3124
+  [total]                        17960.0906  14610.9094
+sex
+  Female                          9959.4946    813.5054
+  Male                            7997.5959  13794.4041
+  [total]                        17957.0906  14607.9094
+capital-gain
+  mean                               31.856   2363.2453
+  std. dev.                        259.3559  10886.1474
+
+capital-loss
+  mean                                    0    194.6267
+  std. dev.                          0.0083    584.0277
+
+hours-per-week
+  mean                              37.6702     43.8392
+  std. dev.                         12.1759      11.689
+
+native-country
+  ?                                       1           1
+  Cambodia                           7.0034     13.9966
+  Canada                            62.0716     60.9284
+  China                             36.0928     40.9072
+  Columbia                          42.1246     18.8754
+  Cuba                              52.5687     44.4313
+  Dominican-Republic                55.1154     16.8846
+  Ecuador                            17.059      12.941
+  El-Salvador                       76.4661     31.5339
+  England                           53.0597     38.9403
+  France                             16.871      14.129
+  Germany                           78.1056     60.8944
+  Greece                             11.001      19.999
+  Guatemala                         49.2771     16.7229
+  Haiti                             36.3743      9.6257
+  Holand-Netherlands                      1           2
+  Honduras                               13           2
+  Hong                              12.0224      9.9776
+  Hungary                            8.0033      6.9967
+  India                             39.3846     62.6154
+  Iran                              19.0118     25.9882
+  Ireland                           17.0852      8.9148
+  Italy                             31.0488     43.9512
+  Jamaica                           61.6352     21.3648
+  Japan                             32.5474     31.4526
+  Laos                              12.0268      7.9732
+  Mexico                           374.0865    270.9135
+  Nicaragua                         22.0895     13.9105
+  Outlying-US(Guam-USVI-etc)        13.0336      2.9664
+  Peru                              24.1061      8.8939
+  Philippines                      111.7943     88.2057
+  Poland                            35.0547     26.9453
+  Portugal                          20.0376     18.9624
+  Puerto-Rico                       79.2388     36.7612
+  Scotland                           9.0108      4.9892
+  South                             46.0361     35.9639
+  Taiwan                            28.0214     24.9786
+  Thailand                           15.016       4.984
+  Trinadad&Tobago                   12.0606      8.9394
+  United-States                  16315.3424  13439.6576
+  Vietnam                           45.1875     23.8125
+  Yugoslavia                         6.0187     11.9813
+  [total]                        17997.0906  14647.9094
+Clustered Instances
+
+0      28448 ( 87%)
+1       4113 ( 13%)
+
+
+Log likelihood: -40.58928
+
+
+Class attribute: income
+Classes to Clusters:
+
+     0     1  <-- assigned to cluster
+ 23057  1663 | <=50K
+  5391  2450 | >50K
+
+Cluster 0 <-- <=50K
+Cluster 1 <-- >50K
+
+Incorrectly clustered instances :	7054.0	 21.664  %
+
